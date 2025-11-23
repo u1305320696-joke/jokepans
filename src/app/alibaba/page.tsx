@@ -73,7 +73,7 @@ export default function AlibabaPage() {
                   {
                     icon: '🌍',
                     title: 'Global Reach',
-                    desc: 'Access international buyers through GlamHub',
+                    desc: 'Access international buyers through JokePan',
                   },
                 ].map((benefit, idx) => (
                   <div key={idx} className="flex gap-4">

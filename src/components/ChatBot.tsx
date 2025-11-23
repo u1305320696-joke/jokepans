@@ -47,7 +47,7 @@ export default function ChatBot() {
 
     // Alibaba integration
     if (message.includes('alibaba') || message.includes('supplier')) {
-      return "Great! You can connect your Alibaba supplier account to GlamHub to:\n\n✓ Import products directly\n✓ Manage inventory\n✓ Track orders\n✓ Access exclusive pricing\n\nVisit our Alibaba page to get started: /alibaba";
+      return "Great! You can connect your Alibaba supplier account to JokePan to:\n\n✓ Import products directly\n✓ Manage inventory\n✓ Track orders\n✓ Access exclusive pricing\n\nVisit our Alibaba page to get started: /alibaba";
     }
 
     // Minimum order
@@ -141,7 +141,7 @@ export default function ChatBot() {
 
       {/* Chat Window */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 z-40 w-96 max-w-sm rounded-2xl shadow-2xl overflow-hidden" style={{ backgroundColor: '#faf8f6' }}>
+        <div className="fixed bottom-24 right-6 z-40 w-96 max-w-sm rounded-2xl shadow-2xl overflow-hidden" style={{ backgroundColor: '#FFFFFF' }}>
           {/* Header */}
           <div
             className="p-4 text-white flex justify-between items-center"
