@@ -220,14 +220,45 @@ NEXT_PUBLIC_API_URL=https://your-production-api.com
 NODE_ENV=production
 ```
 
-## Support
+## Support & Contact
 
-For issues, questions, or feedback:
-- Email: bulk@jokepan.com
-- Phone: +1 (555) 123-4567
+### Get in Touch
+- **Email**: info@jokepan.live
+- **Phone**: +32 466 382 790
+- **Business Email**: wholesale@jokepan.com
+- **Live Chat**: Available 9 AM - 6 PM EST (Monday-Friday)
+
+### Social & Web
+- **Website**: https://jokepan.live (Production)
+- **GitHub**: https://github.com/jokepan/jokepan
+- **Local Dev**: http://localhost:3000
+- **Business Hours**: Monday - Friday, 9:00 AM - 6:00 PM EST
+
+### Website & Design Services
+We offer professional website design and e-commerce solutions. Contact us at:
+- **Phone**: +32 466 382 790
+- **Email**: info@jokepan.live
+- **Services**: Custom web design, marketplace development, Alibaba integration
+
+### For Bulk Orders
+Contact our wholesale team:
+- **Phone**: +32 466 382 790
+- **Email**: wholesale@jokepan.com
+- **Form**: Use the `/bulk-inquiry` page on the platform
+
+### Quick Support
+Use the in-app ChatBot (bottom-right corner) for:
+- Product information
+- Pricing inquiries
+- Alibaba integration help
+- Shipping details
+- Payment methods
 
 ---
 
 **Version**: 1.0.0
-**Last Updated**: November 2025
-**Tech Stack**: Next.js, TypeScript, Tailwind CSS, React 19
+**Last Updated**: November 23, 2025
+**Brand**: JokePan B2B Wholesale Marketplace
+**Contact**: +32 466 382 790 | info@jokepan.live
+**Website**: https://jokepan.live
+**Tech Stack**: Next.js 16, TypeScript, Tailwind CSS, React 19
