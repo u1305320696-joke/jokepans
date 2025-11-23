@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #faf8f6;
-  --foreground: #4a4a4a;
-  --primary: #d4a5a5;
-  --secondary: #e8c4d0;
-  --accent: #f4d9e3;
-  --gold: #c9a876;
-  --rose: #e8a6b8;
-  --pearl: #f5e6e8;
+  --background: #FFFFFF;
+  --foreground: #1a1a1a;
+  --primary: #FF6B6B; /* Red */
+  --secondary: #4ECDC4; /* Blue/Teal */
+  --accent: #FFD93D; /* Yellow */
+  --gold: #FFC107; /* Yellow Gold */
+  --rose: #FF6B9D; /* Red */
+  --pearl: #FFFFFF; /* White */
 }
 
 @theme inline {

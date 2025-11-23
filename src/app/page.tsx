@@ -11,9 +11,9 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="min-h-screen" style={{ backgroundColor: '#faf8f6' }}>
+      <main className="min-h-screen" style={{ backgroundColor: '#FFFFFF' }}>
         {/* Hero Section */}
-        <section style={{ background: 'linear-gradient(135deg, #d4a5a5 0%, #f4d9e3 100%)' }} className="text-white py-20 sm:py-32">
+        <section style={{ background: 'linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%)' }} className="text-white py-20 sm:py-32">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <div>
@@ -54,20 +54,20 @@ export default function Home() {
         </section>
 
         {/* Trust Section */}
-        <section style={{ backgroundColor: '#f9f3f5' }} className="py-12 sm:py-16">
+        <section style={{ backgroundColor: '#f8f8f8' }} className="py-12 sm:py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
               <div>
-                <div className="text-4xl font-bold mb-2" style={{ color: '#d4a5a5' }}>8000+</div>
-                <p style={{ color: '#4a4a4a' }}>Happy Customers</p>
+                <div className="text-4xl font-bold mb-2" style={{ color: '#FF6B6B' }}>8000+</div>
+                <p style={{ color: '#1a1a1a' }}>Happy Customers</p>
               </div>
               <div>
-                <div className="text-4xl font-bold mb-2" style={{ color: '#d4a5a5' }}>300+</div>
-                <p style={{ color: '#4a4a4a' }}>Premium Products</p>
+                <div className="text-4xl font-bold mb-2" style={{ color: '#FF6B6B' }}>300+</div>
+                <p style={{ color: '#1a1a1a' }}>Premium Products</p>
               </div>
               <div>
-                <div className="text-4xl font-bold mb-2" style={{ color: '#d4a5a5' }}>$5M+</div>
-                <p style={{ color: '#4a4a4a' }}>Total Sales</p>
+                <div className="text-4xl font-bold mb-2" style={{ color: '#FF6B6B' }}>$5M+</div>
+                <p style={{ color: '#1a1a1a' }}>Total Sales</p>
               </div>
             </div>
           </div>
@@ -76,30 +76,30 @@ export default function Home() {
         {/* Why Choose Us */}
         <section className="py-16 sm:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12" style={{ color: '#d4a5a5' }}>Why Choose GlamHub?</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12" style={{ color: '#FF6B6B' }}>Why Choose JokePan?</h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 {
-                  icon: <CheckCircle className="w-8 h-8" style={{ color: '#d4a5a5' }} />,
+                  icon: <CheckCircle className="w-8 h-8" style={{ color: '#4ECDC4' }} />,
                   title: 'Luxury Curation',
                   description: 'Handpicked fashion, beauty & home products for discerning entrepreneurs.',
                 },
                 {
-                  icon: <Zap className="w-8 h-8" style={{ color: '#d4a5a5' }} />,
+                  icon: <Zap className="w-8 h-8" style={{ color: '#4ECDC4' }} />,
                   title: 'Instant Access',
                   description: 'Get immediate access with one-click downloads and lifetime updates.',
                 },
                 {
-                  icon: <Users className="w-8 h-8" style={{ color: '#d4a5a5' }} />,
+                  icon: <Users className="w-8 h-8" style={{ color: '#4ECDC4' }} />,
                   title: 'Alibaba Connected',
                   description: 'Seamless integration with Alibaba suppliers and wholesale networks.',
                 },
               ].map((feature, index) => (
-                <div key={index} className="p-8 rounded-lg" style={{ backgroundColor: '#f9f3f5' }}>
+                <div key={index} className="p-8 rounded-lg" style={{ backgroundColor: '#f8f8f8' }}>
                   <div className="mb-4">{feature.icon}</div>
-                  <h3 className="text-xl font-bold mb-3" style={{ color: '#d4a5a5' }}>{feature.title}</h3>
-                  <p style={{ color: '#4a4a4a' }}>{feature.description}</p>
+                  <h3 className="text-xl font-bold mb-3" style={{ color: '#FF6B6B' }}>{feature.title}</h3>
+                  <p style={{ color: '#1a1a1a' }}>{feature.description}</p>
                 </div>
               ))}
             </div>
@@ -107,14 +107,14 @@ export default function Home() {
         </section>
 
         {/* Featured Products */}
-        <section style={{ backgroundColor: '#f9f3f5' }} className="py-16 sm:py-24">
+        <section style={{ backgroundColor: '#f8f8f8' }} className="py-16 sm:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex justify-between items-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold" style={{ color: '#d4a5a5' }}>Featured Collections</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold" style={{ color: '#FF6B6B' }}>Featured Collections</h2>
               <Link
                 href="/products"
                 className="font-semibold hover:opacity-80 transition flex items-center gap-2"
-                style={{ color: '#d4a5a5' }}
+                style={{ color: '#FF6B6B' }}
               >
                 View All <ArrowRight className="w-4 h-4" />
               </Link>
@@ -129,7 +129,7 @@ export default function Home() {
         </section>
 
         {/* Alibaba Integration CTA */}
-        <section style={{ background: 'linear-gradient(135deg, #e8a6b8 0%, #f5e6e8 100%)' }} className="text-white py-16 sm:py-24">
+        <section style={{ background: 'linear-gradient(135deg, #4ECDC4 0%, #FFD93D 100%)' }} className="text-white py-16 sm:py-24">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-6">Connect to Alibaba & Wholesale Markets</h2>
             <p className="text-lg text-white text-opacity-90 mb-8">
@@ -148,7 +148,7 @@ export default function Home() {
         {/* Categories Preview */}
         <section className="py-16 sm:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12" style={{ color: '#d4a5a5' }}>Browse by Category</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12" style={{ color: '#FF6B6B' }}>Browse by Category</h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
               {['Fashion', 'Beauty', 'Home'].map((category) => (
@@ -156,15 +156,15 @@ export default function Home() {
                   key={category}
                   href={`/products?category=${category}`}
                   className="p-6 rounded-lg hover:shadow-md transition text-center group"
-                  style={{ backgroundColor: '#f9f3f5' }}
+                  style={{ backgroundColor: '#f8f8f8' }}
                 >
                   <div className="text-3xl mb-3">
                     {category === 'Fashion' && '👗'}
                     {category === 'Beauty' && '💄'}
                     {category === 'Home' && '🏠'}
                   </div>
-                  <h3 className="font-bold text-lg group-hover:opacity-80 transition" style={{ color: '#d4a5a5' }}>{category}</h3>
-                  <p className="text-sm mt-2" style={{ color: '#4a4a4a' }}>
+                  <h3 className="font-bold text-lg group-hover:opacity-80 transition" style={{ color: '#FF6B6B' }}>{category}</h3>
+                  <p className="text-sm mt-2" style={{ color: '#1a1a1a' }}>
                     {products.filter(p => p.category === category).length} products
                   </p>
                 </Link>

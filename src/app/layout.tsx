@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GlamHub - B2B Wholesale Marketplace",
+  title: "JokePan - B2B Wholesale Marketplace",
   description: "Premium wholesale marketplace for Fashion, Beauty, and Home products",
 };
 

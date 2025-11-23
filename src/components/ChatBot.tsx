@@ -15,7 +15,7 @@ export default function ChatBot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: "Hi! 👋 Welcome to GlamHub. I'm your wholesale assistant. How can I help you today?",
+      text: "Hi! 👋 Welcome to JokePan. I'm your wholesale assistant. How can I help you today?",
       sender: 'bot',
       timestamp: new Date(),
     },
@@ -67,7 +67,7 @@ export default function ChatBot() {
 
     // Contact & support
     if (message.includes('contact') || message.includes('support') || message.includes('help') || message.includes('talk to')) {
-      return "You can reach our wholesale team:\n\n📧 Email: wholesale@glamhub.com\n📞 Phone: +1-800-GLAMHUB\n💬 Live Chat: Available 9 AM - 6 PM EST\n\nOr submit a bulk inquiry form on our website!";
+      return "You can reach our wholesale team:\n\n📧 Email: wholesale@jokepan.com\n📞 Phone: +1-800-JOKEPAN\n💬 Live Chat: Available 9 AM - 6 PM EST\n\nOr submit a bulk inquiry form on our website!";
     }
 
     // Bulk inquiry
@@ -128,7 +128,7 @@ export default function ChatBot() {
         style={{
           width: '60px',
           height: '60px',
-          background: 'linear-gradient(135deg, #d4a5a5 0%, #e8a6b8 100%)',
+          background: 'linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%)',
         }}
         title="Chat with us"
       >
@@ -145,10 +145,10 @@ export default function ChatBot() {
           {/* Header */}
           <div
             className="p-4 text-white flex justify-between items-center"
-            style={{ background: 'linear-gradient(135deg, #d4a5a5 0%, #e8a6b8 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%)' }}
           >
             <div>
-              <h3 className="font-bold text-lg">GlamHub Assistant</h3>
+              <h3 className="font-bold text-lg">JokePan Assistant</h3>
               <p className="text-sm text-white/80">Always here to help</p>
             </div>
             <button
@@ -174,7 +174,7 @@ export default function ChatBot() {
                   }`}
                   style={
                     message.sender === 'user'
-                      ? { backgroundColor: '#e8a6b8', color: 'white' }
+                      ? { backgroundColor: '#FF6B6B', color: 'white' }
                       : {}
                   }
                 >
@@ -206,13 +206,13 @@ export default function ChatBot() {
                 onKeyPress={handleKeyPress}
                 placeholder="Ask about products, pricing..."
                 className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2"
-                style={{ borderColor: '#d4a5a5' }}
+                style={{ borderColor: '#FF6B6B' }}
               />
               <button
                 onClick={handleSendMessage}
                 disabled={!input.trim() || isLoading}
                 className="p-2 rounded-lg disabled:opacity-50"
-                style={{ backgroundColor: '#d4a5a5', color: 'white' }}
+                style={{ backgroundColor: '#FF6B6B', color: 'white' }}
               >
                 <Send className="w-5 h-5" />
               </button>

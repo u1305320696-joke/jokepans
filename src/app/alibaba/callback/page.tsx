@@ -61,13 +61,13 @@ function CallbackContent() {
   }, [searchParams]);
 
   return (
-    <main className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#faf8f6' }}>
+    <main className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
       <div className="max-w-md w-full mx-auto px-4">
         <div className="bg-white rounded-2xl shadow-xl p-8 text-center">
           {status === 'loading' && (
             <>
-              <Loader className="w-16 h-16 mx-auto mb-4 animate-spin" style={{ color: '#d4a5a5' }} />
-              <h2 className="text-2xl font-bold mb-2" style={{ color: '#4a4a4a' }}>Connecting...</h2>
+              <Loader className="w-16 h-16 mx-auto mb-4 animate-spin" style={{ color: '#FF6B6B' }} />
+              <h2 className="text-2xl font-bold mb-2" style={{ color: '#1a1a1a' }}>Connecting...</h2>
               <p className="text-gray-600">Please wait while we connect your Alibaba account.</p>
             </>
           )}
@@ -75,13 +75,13 @@ function CallbackContent() {
           {status === 'success' && (
             <>
               <div className="mb-4">
-                <CheckCircle className="w-16 h-16 mx-auto" style={{ color: '#d4a5a5' }} />
+                <CheckCircle className="w-16 h-16 mx-auto" style={{ color: '#4ECDC4' }} />
               </div>
-              <h2 className="text-2xl font-bold mb-2" style={{ color: '#d4a5a5' }}>Success!</h2>
+              <h2 className="text-2xl font-bold mb-2" style={{ color: '#FF6B6B' }}>Success!</h2>
               <p className="text-gray-600 mb-6">{message}</p>
               <Link
                 href="/alibaba/dashboard"
-                style={{ background: 'linear-gradient(135deg, #d4a5a5 0%, #e8a6b8 100%)' }}
+                style={{ background: 'linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%)' }}
                 className="inline-block text-white py-3 px-8 rounded-lg font-bold hover:shadow-lg transition"
               >
                 Go to Dashboard
@@ -92,14 +92,14 @@ function CallbackContent() {
           {status === 'error' && (
             <>
               <div className="mb-4">
-                <AlertCircle className="w-16 h-16 mx-auto" style={{ color: '#d4a5a5' }} />
+                <AlertCircle className="w-16 h-16 mx-auto" style={{ color: '#FF6B6B' }} />
               </div>
-              <h2 className="text-2xl font-bold mb-2" style={{ color: '#d4a5a5' }}>Connection Failed</h2>
+              <h2 className="text-2xl font-bold mb-2" style={{ color: '#FF6B6B' }}>Connection Failed</h2>
               <p className="text-gray-600 mb-6">{message}</p>
               <Link
                 href="/alibaba"
                 className="inline-block border-2 py-3 px-8 rounded-lg font-bold transition"
-                style={{ borderColor: '#d4a5a5', color: '#d4a5a5' }}
+                style={{ borderColor: '#FF6B6B', color: '#FF6B6B' }}
               >
                 Try Again
               </Link>
@@ -116,11 +116,11 @@ export default function AlibabaCallbackPage() {
     <>
       <Header />
       <Suspense fallback={
-        <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#faf8f6' }}>
+        <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
           <div className="max-w-md w-full mx-auto px-4">
             <div className="bg-white rounded-2xl shadow-xl p-8 text-center">
-              <Loader className="w-16 h-16 mx-auto mb-4 animate-spin" style={{ color: '#d4a5a5' }} />
-              <h2 className="text-2xl font-bold mb-2" style={{ color: '#4a4a4a' }}>Connecting...</h2>
+              <Loader className="w-16 h-16 mx-auto mb-4 animate-spin" style={{ color: '#FF6B6B' }} />
+              <h2 className="text-2xl font-bold mb-2" style={{ color: '#1a1a1a' }}>Connecting...</h2>
               <p className="text-gray-600">Please wait while we connect your Alibaba account.</p>
             </div>
           </div>

@@ -2,13 +2,13 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="text-white py-12" style={{ background: 'linear-gradient(135deg, #4a4a4a 0%, #6a6a6a 100%)' }}>
+    <footer className="text-white py-12" style={{ background: 'linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%)' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-4">GlamHub</h3>
-            <p className="text-sm text-gray-300">
+            <h3 className="text-white font-bold text-lg mb-4">JokePan</h3>
+            <p className="text-sm text-gray-100">
               Premium fashion, beauty, and home products for entrepreneurs and wholesalers worldwide.
             </p>
           </div>
@@ -48,8 +48,8 @@ export default function Footer() {
 
         <div className="border-t border-gray-600 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-sm text-gray-300">
-              © 2025 GlamHub. All rights reserved.
+            <p className="text-sm text-gray-100">
+              © 2025 JokePan. All rights reserved.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="text-gray-300 hover:text-white transition">Twitter</a>
